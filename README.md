@@ -73,6 +73,6 @@ Classic Snake gameplay with a modern responsive interface and score tracking.
 
 ## 👨‍💻 Author
 
-Mohd Zaman
+Mohd Saif
 
 If you like this project, don't forget to ⭐ the repository!
